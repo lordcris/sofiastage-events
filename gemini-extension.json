@@ -1,0 +1,13 @@
+{
+  "name": "sofiastage-events",
+  "version": "1.1.0",
+  "description": "Find current theatre, music, dance and children's events in Sofia and other Bulgarian cities by date, venue, title or performer.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "sofiastage": {
+      "type": "http",
+      "url": "https://api.sofiastage.com/mcp",
+      "timeout": 30000
+    }
+  }
+}
